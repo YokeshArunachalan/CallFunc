@@ -1,0 +1,18 @@
+void android()
+{
+  print("This is Android");
+}
+void oneui()
+{
+  print("This is One UI");
+}
+void apple()
+{
+  print("This is Ios");
+}
+void main()
+{
+  android();
+  oneui();
+  apple();
+}
